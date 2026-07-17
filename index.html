@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Masterni — simple chapter summaries and practice tests for KV, NVS and NCERT students." />
+  <title>Masterni — Learn smart. Master every chapter.</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-strip">🇮🇳 Made for India's curious young minds</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Masterni home">
+      <span class="brand-mark">M</span>
+      <span>Masterni</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#learn">Learn</a><a href="#how">How it works</a><a href="#about">About us</a>
+    </nav>
+    <div class="header-actions">
+      <a class="youtube-link" href="https://www.youtube.com/@Masterni" target="_blank" rel="noreferrer">▶ YouTube</a>
+      <button class="menu-button" aria-label="Open menu" aria-expanded="false">☰</button>
+      <a class="button small desktop-cta" href="#learn">Start learning</a>
+    </div>
+  </header>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><a href="#learn">Learn</a><a href="#how">How it works</a><a href="#about">About us</a></nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>✦</span> YOUR STUDY BUDDY, ALWAYS READY</div>
+        <h1>Understand better.<br><em>Score brighter.</em></h1>
+        <p>Clear chapter summaries and quick practice tests for KV, NVS and NCERT students — all in one happy place.</p>
+        <div class="hero-actions">
+          <a class="button" href="#learn">Explore your class <span>→</span></a>
+          <button class="text-button" data-scroll="how"><span class="play">▶</span> See how it works</button>
+        </div>
+        <div class="trust-row">
+          <div class="avatar-stack"><span>अ</span><span>क</span><span>म</span></div>
+          <div><strong>Made for every learner</strong><small>Short notes · Simple language · Smart practice</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a student learning">
+        <div class="blob"></div>
+        <div class="spark s1">✦</div><div class="spark s2">✦</div>
+        <div class="study-card">
+          <div class="card-top"><span class="mini-logo">M</span><span>Today’s progress</span><b>•••</b></div>
+          <div class="subject-icon">📐</div>
+          <strong>Mathematics</strong><small>Fractions & Decimals</small>
+          <div class="progress"><i></i></div>
+          <div class="card-stats"><span><b>8/10</b> questions</span><span><b>80%</b> score</span></div>
+        </div>
+        <div class="floating-note note-one">✓<span><b>Chapter complete!</b><small>Great work, champion</small></span></div>
+        <div class="floating-note note-two">🔥<span><b>5 day streak</b><small>Keep it going!</small></span></div>
+        <div class="pencil">✎</div>
+      </div>
+    </section>
+
+    <section class="board-band" aria-label="Supported school systems">
+      <span>Learning made simple for</span><b>KV Students</b><i></i><b>NVS Students</b><i></i><b>NCERT Curriculum</b>
+    </section>
+
+    <section class="learn-section" id="learn">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span>✦</span> PICK UP WHERE YOU LEFT OFF</div><h2>What would you like to <em>master?</em></h2></div>
+        <p>Choose your board and class to find clear notes, key ideas and a quick test for every chapter.</p>
+      </div>
+      <div class="filter-panel">
+        <div class="filter-group"><label>My school</label><div class="segmented" data-filter="board"><button class="active" data-value="all">All</button><button data-value="kv">KV</button><button data-value="nvs">NVS</button><button data-value="ncert">NCERT</button></div></div>
+        <div class="filter-group"><label>My class</label><select id="classFilter" aria-label="Choose class"><option value="all">All classes</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8">Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option><option value="11">Class 11</option><option value="12">Class 12</option></select></div>
+      </div>
+
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="chapter-card coral" data-board="kv ncert" data-class="6">
+          <div class="chapter-cover"><span>MATHEMATICS</span><b>01</b><div>➗</div></div>
+          <div class="chapter-body"><div class="meta"><span>Class 6</span><span>10 min read</span></div><h3>Knowing Our Numbers</h3><p>Place values, comparisons and the wonderful world of big numbers.</p><div class="card-footer"><span><b>12</b> key ideas</span><button class="quiz-button" data-chapter="Knowing Our Numbers">Take test →</button></div></div>
+        </article>
+        <article class="chapter-card blue" data-board="nvs ncert" data-class="7">
+          <div class="chapter-cover"><span>SCIENCE</span><b>02</b><div>🌱</div></div>
+          <div class="chapter-body"><div class="meta"><span>Class 7</span><span>8 min read</span></div><h3>Nutrition in Plants</h3><p>How green plants prepare food and keep life on Earth moving.</p><div class="card-footer"><span><b>9</b> key ideas</span><button class="quiz-button" data-chapter="Nutrition in Plants">Take test →</button></div></div>
+        </article>
+        <article class="chapter-card yellow" data-board="kv nvs ncert" data-class="8">
+          <div class="chapter-cover"><span>SOCIAL SCIENCE</span><b>03</b><div>🏛️</div></div>
+          <div class="chapter-body"><div class="meta"><span>Class 8</span><span>12 min read</span></div><h3>The Indian Constitution</h3><p>Discover the ideas and values at the heart of our democracy.</p><div class="card-footer"><span><b>14</b> key ideas</span><button class="quiz-button" data-chapter="The Indian Constitution">Take test →</button></div></div>
+        </article>
+        <article class="chapter-card purple" data-board="kv ncert" data-class="9">
+          <div class="chapter-cover"><span>ENGLISH</span><b>04</b><div>📖</div></div>
+          <div class="chapter-body"><div class="meta"><span>Class 9</span><span>7 min read</span></div><h3>The Fun They Had</h3><p>A thoughtful story about schools, friendship and learning in the future.</p><div class="card-footer"><span><b>8</b> key ideas</span><button class="quiz-button" data-chapter="The Fun They Had">Take test →</button></div></div>
+        </article>
+        <article class="chapter-card green" data-board="nvs ncert" data-class="10">
+          <div class="chapter-cover"><span>SCIENCE</span><b>05</b><div>⚗️</div></div>
+          <div class="chapter-body"><div class="meta"><span>Class 10</span><span>11 min read</span></div><h3>Chemical Reactions</h3><p>Learn how substances change, react and create something new.</p><div class="card-footer"><span><b>11</b> key ideas</span><button class="quiz-button" data-chapter="Chemical Reactions">Take test →</button></div></div>
+        </article>
+        <article class="chapter-card orange" data-board="kv nvs ncert" data-class="12">
+          <div class="chapter-cover"><span>PHYSICS</span><b>06</b><div>⚡</div></div>
+          <div class="chapter-body"><div class="meta"><span>Class 12</span><span>14 min read</span></div><h3>Electric Charges</h3><p>Explore charges, fields and the invisible forces around us.</p><div class="card-footer"><span><b>15</b> key ideas</span><button class="quiz-button" data-chapter="Electric Charges">Take test →</button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" hidden>No chapters match this selection yet. New lessons are coming soon!</p>
+      <div class="placeholder-note"><span>＋</span><div><b>Your full lesson library goes here</b><p>These sample cards are ready to be replaced with summaries and questions for every NCERT chapter.</p></div></div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="eyebrow light"><span>✦</span> SMALL STEPS, BIG RESULTS</div><h2>Master any chapter in <em>three simple steps</em></h2>
+      <div class="steps"><article><b>01</b><div>📚</div><h3>Read the summary</h3><p>Understand every important idea in clear, student-friendly language.</p></article><article><b>02</b><div>💡</div><h3>Remember key points</h3><p>Use bite-sized notes and examples to make revision feel effortless.</p></article><article><b>03</b><div>🎯</div><h3>Take the quick test</h3><p>Answer objective questions and instantly see what you've mastered.</p></article></div>
+    </section>
+
+    <section class="about-section" id="about"><div><span class="large-mark">M</span></div><div><div class="eyebrow"><span>♥</span> LEARNING WITH MASTerni</div><h2>A teacher on your screen.<br><em>A cheerleader by your side.</em></h2><p>Masterni began with a simple belief: every student deserves explanations that make them say, “Oh, now I get it!” Our lessons help you learn at your pace, build confidence and walk into every test ready.</p><a class="button" href="https://www.youtube.com/@Masterni" target="_blank" rel="noreferrer">Visit our YouTube channel <span>↗</span></a></div></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span>Masterni</span></a><p>Learn with clarity. Grow with confidence.</p><div><a href="#learn">Lessons</a><a href="#how">How it works</a><a href="https://www.youtube.com/@Masterni">YouTube</a></div><small>© 2026 Masterni. Made with ♥ for learners everywhere.</small></footer>
+
+  <div class="modal" id="quizModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+    <div class="modal-backdrop" data-close-modal></div><div class="modal-card"><button class="modal-close" data-close-modal aria-label="Close quiz">×</button><div class="quiz-progress"><i></i></div><span class="quiz-label">QUICK CHECK · QUESTION 1 OF 1</span><h2 id="quizTitle">Chapter test</h2><p id="quizQuestion">Which answer best describes the main idea of this chapter?</p><div class="answers"><button data-correct="true">Understanding the core concept</button><button>Memorising without meaning</button><button>Skipping the chapter</button><button>None of these</button></div><p class="feedback" aria-live="polite"></p></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
